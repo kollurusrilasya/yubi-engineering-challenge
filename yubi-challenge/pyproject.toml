@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apms"
+version = "0.1.0"
+description = "Autonomous Portfolio Management System — Yubi Engineering Campus Challenge, Problem 5"
+requires-python = ">=3.11"
+authors = [{ name = "Kolluru Sri Lasya" }]
+# Exact pins: the build must be reproducible (PDF mandate 2).
+dependencies = [
+    "numpy==2.3.5",
+    "pydantic==2.11.7",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest==8.4.1",
+    "hypothesis==6.135.26",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,18 @@
+# Exact pins for the complete dependency closure (runtime + test).
+# Install with:  pip install --no-deps -r requirements.lock
+# `--no-deps` makes pip fail loudly if any transitive dependency is missing from this file.
+# Generated from a working environment (Python 3.13); runtime needs only numpy and pydantic.
+annotated-types==0.8.0
+attrs==26.1.0
+hypothesis==6.135.26
+iniconfig==2.3.1
+numpy==2.3.5
+packaging==26.4
+pluggy==1.7.0
+pydantic==2.11.7
+pydantic_core==2.33.2
+Pygments==2.21.0
+pytest==8.4.1
+sortedcontainers==2.4.0
+typing-inspection==0.4.5
+typing_extensions==4.16.0

@@ -1,0 +1,1958 @@
+{
+ "meta": {
+  "generated": "2026-12-06 09:46",
+  "python": "3.13.18",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "quick": false
+ },
+ "oos_variants": {
+  "seeds": [
+   9001,
+   9002,
+   9003,
+   9004,
+   9005,
+   9006,
+   9007,
+   9008,
+   9009,
+   9010
+  ],
+  "summary": {
+   "buy_and_hold": {
+    "median.ann_return": {
+     "mean": 0.08474207754934568,
+     "std": 0.04368123666250552,
+     "min": -0.006449031831538221,
+     "max": 0.13104524084847213
+    },
+    "median.ann_vol": {
+     "mean": 0.06593108223091419,
+     "std": 0.02030354510306964,
+     "min": 0.039309308767328674,
+     "max": 0.10786250576288486
+    },
+    "median.sharpe": {
+     "mean": 0.25510989941194906,
+     "std": 0.5754316380224979,
+     "min": -0.862896477604291,
+     "max": 0.889589709698791
+    },
+    "median.sortino": {
+     "mean": 0.3872014829284901,
+     "std": 0.8049707261558898,
+     "min": -1.1342592435820373,
+     "max": 1.2443771609177299
+    },
+    "median.max_drawdown": {
+     "mean": 0.07610144930914972,
+     "std": 0.04119432720463653,
+     "min": 0.024123489909351092,
+     "max": 0.14228039708543744
+    },
+    "worst_client_max_drawdown": {
+     "mean": 0.18047808051240044,
+     "std": 0.07832739139631023,
+     "min": 0.07920595140506725,
+     "max": 0.3025588378110369
+    },
+    "annual_turnover": {
+     "mean": 0.6462039608263516,
+     "std": 0.09578011406601314,
+     "min": 0.4970913479648625,
+     "max": 0.8303686322223662
+    },
+    "cost_drag_bps_per_year": {
+     "mean": 6.67617426633809,
+     "std": 0.8148038316769572,
+     "min": 5.064617746124463,
+     "max": 7.984266052415161
+    },
+    "excursion_share": {
+     "mean": 0.14305555555555555,
+     "std": 0.10806624115446173,
+     "min": 0.0021825396825396826,
+     "max": 0.28924603174603175
+    },
+    "realised_vol_within_budget_frac": {
+     "mean": 0.9380000000000001,
+     "std": 0.18219647514580395,
+     "min": 0.42,
+     "max": 1.0
+    }
+   },
+   "calendar_only": {
+    "median.ann_return": {
+     "mean": 0.088636864579747,
+     "std": 0.039984002232640134,
+     "min": 0.005280398258451391,
+     "max": 0.130963983071398
+    },
+    "median.ann_vol": {
+     "mean": 0.06531425548596896,
+     "std": 0.012432950938846502,
+     "min": 0.037859852782617984,
+     "max": 0.08378512072742124
+    },
+    "median.sharpe": {
+     "mean": 0.3320173034932129,
+     "std": 0.5161267291439423,
+     "min": -0.6259205954730136,
+     "max": 0.9411160577034522
+    },
+    "median.sortino": {
+     "mean": 0.4884986159668484,
+     "std": 0.7331657483257699,
+     "min": -0.8367873600919691,
+     "max": 1.4231735902645717
+    },
+    "median.max_drawdown": {
+     "mean": 0.07037913116566866,
+     "std": 0.029936714099323945,
+     "min": 0.0232594395660764,
+     "max": 0.12855704315688488
+    },
+    "worst_client_max_drawdown": {
+     "mean": 0.14830048940544177,
+     "std": 0.04348144916195561,
+     "min": 0.07959779418442336,
+     "max": 0.21729961295797606
+    },
+    "annual_turnover": {
+     "mean": 1.428739556477661,
+     "std": 0.3467686787801627,
+     "min": 0.9962427374173065,
+     "max": 2.1648695489747154
+    },
+    "cost_drag_bps_per_year": {
+     "mean": 13.794849145721642,
+     "std": 3.104545992067489,
+     "min": 10.082022980541753,
+     "max": 21.043681846693893
+    },
+    "excursion_share": {
+     "mean": 0.024817460317460315,
+     "std": 0.024785149402765105,
+     "min": 0.004642857142857143,
+     "max": 0.07325396825396825
+    },
+    "realised_vol_within_budget_frac": {
+     "mean": 1.0,
+     "std": 0.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   },
+   "full_agent": {
+    "median.ann_return": {
+     "mean": 0.09034507798497325,
+     "std": 0.03836997879623476,
+     "min": 0.015333370413172509,
+     "max": 0.130963983071398
+    },
+    "median.ann_vol": {
+     "mean": 0.06396748640676296,
+     "std": 0.011192316728950954,
+     "min": 0.037859852782617984,
+     "max": 0.0791890044983373
+    },
+    "median.sharpe": {
+     "mean": 0.34508611192299715,
+     "std": 0.5390237909211695,
+     "min": -0.6443477674661369,
+     "max": 0.952297139996594
+    },
+    "median.sortino": {
+     "mean": 0.5120148436701627,
+     "std": 0.7688238467782882,
+     "min": -0.8586886066829189,
+     "max": 1.4240905341848733
+    },
+    "median.max_drawdown": {
+     "mean": 0.0653071298659766,
+     "std": 0.025265757463778595,
+     "min": 0.0232594395660764,
+     "max": 0.10365682000647874
+    },
+    "worst_client_max_drawdown": {
+     "mean": 0.1399025051456289,
+     "std": 0.04018247413320439,
+     "min": 0.07959779418442336,
+     "max": 0.18175032604358932
+    },
+    "annual_turnover": {
+     "mean": 1.6001896408192144,
+     "std": 0.4802566241079398,
+     "min": 0.998865635485089,
+     "max": 2.305983246281261
+    },
+    "cost_drag_bps_per_year": {
+     "mean": 15.263252917889412,
+     "std": 4.231609707829896,
+     "min": 10.111779412868358,
+     "max": 21.917080121571207
+    },
+    "excursion_share": {
+     "mean": 0.004412698412698413,
+     "std": 0.003402058801260143,
+     "min": 0.0012301587301587302,
+     "max": 0.010793650793650795
+    },
+    "realised_vol_within_budget_frac": {
+     "mean": 1.0,
+     "std": 0.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   }
+  },
+  "paired": {
+   "full_agent_minus_buy_and_hold": {
+    "median.ann_return": {
+     "mean_diff": 0.005603000435627581,
+     "std_err": 0.002591425877812997,
+     "seeds_where_full_agent_higher": 6,
+     "n": 10
+    },
+    "median.ann_vol": {
+     "mean_diff": -0.00196359582415124,
+     "std_err": 0.004043580234380969,
+     "seeds_where_full_agent_higher": 4,
+     "n": 10
+    },
+    "median.sharpe": {
+     "mean_diff": 0.08997621251104809,
+     "std_err": 0.02042852561783266,
+     "seeds_where_full_agent_higher": 10,
+     "n": 10
+    },
+    "median.sortino": {
+     "mean_diff": 0.12481336074167268,
+     "std_err": 0.02814126243146891,
+     "seeds_where_full_agent_higher": 10,
+     "n": 10
+    },
+    "median.max_drawdown": {
+     "mean_diff": -0.010794319443173134,
+     "std_err": 0.007789197869264378,
+     "seeds_where_full_agent_higher": 3,
+     "n": 10
+    },
+    "worst_client_max_drawdown": {
+     "mean_diff": -0.04057557536677152,
+     "std_err": 0.017587868819152884,
+     "seeds_where_full_agent_higher": 3,
+     "n": 10
+    },
+    "annual_turnover": {
+     "mean_diff": 0.9539856799928629,
+     "std_err": 0.1396376900711125,
+     "seeds_where_full_agent_higher": 10,
+     "n": 10
+    },
+    "cost_drag_bps_per_year": {
+     "mean_diff": 8.587078651551325,
+     "std_err": 1.238331638963824,
+     "seeds_where_full_agent_higher": 10,
+     "n": 10
+    },
+    "excursion_share": {
+     "mean_diff": -0.13864285714285712,
+     "std_err": 0.033281376846392326,
+     "seeds_where_full_agent_higher": 1,
+     "n": 10
+    },
+    "realised_vol_within_budget_frac": {
+     "mean_diff": 0.06200000000000001,
+     "std_err": 0.05761558431149993,
+     "seeds_where_full_agent_higher": 3,
+     "n": 10
+    }
+   },
+   "full_agent_minus_calendar_only": {
+    "median.ann_return": {
+     "mean_diff": 0.0017082134052262554,
+     "std_err": 0.0012353995591643063,
+     "seeds_where_full_agent_higher": 4,
+     "n": 10
+    },
+    "median.ann_vol": {
+     "mean_diff": -0.0013467690792060053,
+     "std_err": 0.0005632574318077333,
+     "seeds_where_full_agent_higher": 0,
+     "n": 10
+    },
+    "median.sharpe": {
+     "mean_diff": 0.013068808429784234,
+     "std_err": 0.018352223289300206,
+     "seeds_where_full_agent_higher": 5,
+     "n": 10
+    },
+    "median.sortino": {
+     "mean_diff": 0.023516227703314352,
+     "std_err": 0.02822334330655132,
+     "seeds_where_full_agent_higher": 5,
+     "n": 10
+    },
+    "median.max_drawdown": {
+     "mean_diff": -0.005072001299692075,
+     "std_err": 0.002871835225992999,
+     "seeds_where_full_agent_higher": 1,
+     "n": 10
+    },
+    "worst_client_max_drawdown": {
+     "mean_diff": -0.00839798425981283,
+     "std_err": 0.004408792278777499,
+     "seeds_where_full_agent_higher": 0,
+     "n": 10
+    },
+    "annual_turnover": {
+     "mean_diff": 0.17145008434155326,
+     "std_err": 0.08623232684144999,
+     "seeds_where_full_agent_higher": 10,
+     "n": 10
+    },
+    "cost_drag_bps_per_year": {
+     "mean_diff": 1.468403772167771,
+     "std_err": 0.8278153045788516,
+     "seeds_where_full_agent_higher": 10,
+     "n": 10
+    },
+    "excursion_share": {
+     "mean_diff": -0.020404761904761905,
+     "std_err": 0.006858870075270607,
+     "seeds_where_full_agent_higher": 0,
+     "n": 10
+    },
+    "realised_vol_within_budget_frac": {
+     "mean_diff": 0.0,
+     "std_err": 0.0,
+     "seeds_where_full_agent_higher": 0,
+     "n": 10
+    }
+   }
+  },
+  "totals": {
+   "buy_and_hold": {
+    "fills_checked": 17222,
+    "active_breaches": 0,
+    "unsuitable_trades": 0,
+    "all_verified_ok": true,
+    "excursion_episode_max_days": 357,
+    "excursion_episode_p95_days_worst_seed": 197.0
+   },
+   "calendar_only": {
+    "fills_checked": 61066,
+    "active_breaches": 0,
+    "unsuitable_trades": 0,
+    "all_verified_ok": true,
+    "excursion_episode_max_days": 29,
+    "excursion_episode_p95_days_worst_seed": 28.899999999999977
+   },
+   "full_agent": {
+    "fills_checked": 67353,
+    "active_breaches": 0,
+    "unsuitable_trades": 0,
+    "all_verified_ok": true,
+    "excursion_episode_max_days": 2,
+    "excursion_episode_p95_days_worst_seed": 2.0
+   }
+  },
+  "runs": {
+   "buy_and_hold": [
+    {
+     "median": {
+      "ann_return": 0.13104524084847213,
+      "ann_vol": 0.06708350441212066,
+      "sharpe": 0.889589709698791,
+      "sortino": 1.2124402783274795,
+      "max_drawdown": 0.0633652497490459,
+      "calmar": 1.8671055074935565,
+      "var_95": 0.005902514394421151,
+      "cvar_95": 0.009899546077675406
+     },
+     "annual_turnover": 0.6550036732249283,
+     "excursion_share": 0.25313492063492066,
+     "derisk_client_days": 0,
+     "fills": 1717,
+     "rejections": 3
+    },
+    {
+     "median": {
+      "ann_return": 0.12746478032969444,
+      "ann_vol": 0.07225684871024882,
+      "sharpe": 0.7257188979830524,
+      "sortino": 1.0709023453502229,
+      "max_drawdown": 0.04967729238579077,
+      "calmar": 2.6674090809397795,
+      "var_95": 0.006598840731537993,
+      "cvar_95": 0.00968425256032019
+     },
+     "annual_turnover": 0.4970913479648625,
+     "excursion_share": 0.15507936507936507,
+     "derisk_client_days": 0,
+     "fills": 1466,
+     "rejections": 7
+    },
+    {
+     "median": {
+      "ann_return": -0.006449031831538221,
+      "ann_vol": 0.07860843569163083,
+      "sharpe": -0.862896477604291,
+      "sortino": -1.1342592435820373,
+      "max_drawdown": 0.14228039708543744,
+      "calmar": -0.0272543169996997,
+      "var_95": 0.007763581081461923,
+      "cvar_95": 0.01202065400319319
+     },
+     "annual_turnover": 0.5719632166999655,
+     "excursion_share": 0.2044047619047619,
+     "derisk_client_days": 1321,
+     "fills": 1452,
+     "rejections": 0
+    },
+    {
+     "median": {
+      "ann_return": 0.08772326475404912,
+      "ann_vol": 0.05657811772714309,
+      "sharpe": 0.46160248826745637,
+      "sortino": 0.6837051088444566,
+      "max_drawdown": 0.07242195446788152,
+      "calmar": 1.2685918377145755,
+      "var_95": 0.005145500251320475,
+      "cvar_95": 0.007448238464148816
+     },
+     "annual_turnover": 0.6012736757921451,
+     "excursion_share": 0.1076984126984127,
+     "derisk_client_days": 0,
+     "fills": 1898,
+     "rejections": 8
+    },
+    {
+     "median": {
+      "ann_return": 0.04558454983576554,
+      "ann_vol": 0.08115121004209955,
+      "sharpe": -0.3050274692039685,
+      "sortino": -0.40809223357135005,
+      "max_drawdown": 0.11341958724463519,
+      "calmar": 0.3990412755950394,
+      "var_95": 0.007348887701397038,
+      "cvar_95": 0.012189286275439899
+     },
+     "annual_turnover": 0.7208496937579569,
+     "excursion_share": 0.28924603174603175,
+     "derisk_client_days": 374,
+     "fills": 1429,
+     "rejections": 11
+    },
+    {
+     "median": {
+      "ann_return": 0.09256978305213048,
+      "ann_vol": 0.039309308767328674,
+      "sharpe": 0.4070977147105928,
+      "sortino": 0.5892513982371015,
+      "max_drawdown": 0.024123489909351092,
+      "calmar": 3.8107141180951203,
+      "var_95": 0.00345745895120727,
+      "cvar_95": 0.004924916115937188
+     },
+     "annual_turnover": 0.5975143804925235,
+     "excursion_share": 0.05718253968253968,
+     "derisk_client_days": 0,
+     "fills": 1907,
+     "rejections": 20
+    },
+    {
+     "median": {
+      "ann_return": 0.11879885285515979,
+      "ann_vol": 0.0451540375480096,
+      "sharpe": 0.8379482236041484,
+      "sortino": 1.2443771609177299,
+      "max_drawdown": 0.030860989143406237,
+      "calmar": 3.413190567409816,
+      "var_95": 0.003915675392230087,
+      "cvar_95": 0.005930274013877152
+     },
+     "annual_turnover": 0.6574628510158016,
+     "excursion_share": 0.006388888888888889,
+     "derisk_client_days": 0,
+     "fills": 2177,
+     "rejections": 2
+    },
+    {
+     "median": {
+      "ann_return": 0.08647484116731208,
+      "ann_vol": 0.06193862690492054,
+      "sharpe": 0.302420374844833,
+      "sortino": 0.4055663698683928,
+      "max_drawdown": 0.08137916108803805,
+      "calmar": 1.1753291912347938,
+      "var_95": 0.00662648417470193,
+      "cvar_95": 0.00920590961087837
+     },
+     "annual_turnover": 0.59450992976042,
+     "excursion_share": 0.0823015873015873,
+     "derisk_client_days": 0,
+     "fills": 1670,
+     "rejections": 0
+    },
+    {
+     "median": {
+      "ann_return": 0.049645287814498285,
+      "ann_vol": 0.049368226742755296,
+      "sharpe": -0.33889949923453666,
+      "sortino": -0.4925276251821785,
+      "max_drawdown": 0.05075000565395671,
+      "calmar": 0.9772072309218911,
+      "var_95": 0.0045439352455415305,
+      "cvar_95": 0.005785574381371552
+     },
+     "annual_turnover": 0.7360022073325466,
+     "excursion_share": 0.0021825396825396826,
+     "derisk_client_days": 0,
+     "fills": 1857,
+     "rejections": 36
+    },
+    {
+     "median": {
+      "ann_return": 0.11456320666791309,
+      "ann_vol": 0.10786250576288486,
+      "sharpe": 0.4335450310534129,
+      "sortino": 0.7006512700750837,
+      "max_drawdown": 0.1327363663639543,
+      "calmar": 0.9236153739302372,
+      "var_95": 0.009234859644512114,
+      "cvar_95": 0.013610171902279446
+     },
+     "annual_turnover": 0.8303686322223662,
+     "excursion_share": 0.2729365079365079,
+     "derisk_client_days": 858,
+     "fills": 1649,
+     "rejections": 3
+    }
+   ],
+   "calendar_only": [
+    {
+     "median": {
+      "ann_return": 0.130963983071398,
+      "ann_vol": 0.06321875328480539,
+      "sharpe": 0.9307407692358673,
+      "sortino": 1.2347080683578608,
+      "max_drawdown": 0.06099084771002361,
+      "calmar": 1.990661495850755,
+      "var_95": 0.005676480911427045,
+      "cvar_95": 0.009065990423101609
+     },
+     "annual_turnover": 1.5876759481000204,
+     "excursion_share": 0.012896825396825396,
+     "derisk_client_days": 0,
+     "fills": 6026,
+     "rejections": 14
+    },
+    {
+     "median": {
+      "ann_return": 0.12472029633773263,
+      "ann_vol": 0.06616554319506515,
+      "sharpe": 0.7427783726454364,
+      "sortino": 1.0983581979615291,
+      "max_drawdown": 0.04249159826882276,
+      "calmar": 2.9410688764959625,
+      "var_95": 0.006155332566867988,
+      "cvar_95": 0.008681360806423163
+     },
+     "annual_turnover": 1.4016942284863327,
+     "excursion_share": 0.014722222222222222,
+     "derisk_client_days": 0,
+     "fills": 6115,
+     "rejections": 21
+    },
+    {
+     "median": {
+      "ann_return": 0.005280398258451391,
+      "ann_vol": 0.07792173993685865,
+      "sharpe": -0.6259205954730136,
+      "sortino": -0.8367873600919691,
+      "max_drawdown": 0.12855704315688488,
+      "calmar": 0.04092649862040728,
+      "var_95": 0.00742958506226098,
+      "cvar_95": 0.011648591951460865
+     },
+     "annual_turnover": 1.3728124188422344,
+     "excursion_share": 0.07325396825396825,
+     "derisk_client_days": 373,
+     "fills": 5894,
+     "rejections": 0
+    },
+    {
+     "median": {
+      "ann_return": 0.09216956428763357,
+      "ann_vol": 0.06058656082069938,
+      "sharpe": 0.46125835710697316,
+      "sortino": 0.6828052462888441,
+      "max_drawdown": 0.0709775043596263,
+      "calmar": 1.2820898096800675,
+      "var_95": 0.0053660228382380925,
+      "cvar_95": 0.00779271329493994
+     },
+     "annual_turnover": 1.2789677158004822,
+     "excursion_share": 0.01892857142857143,
+     "derisk_client_days": 0,
+     "fills": 5767,
+     "rejections": 14
+    },
+    {
+     "median": {
+      "ann_return": 0.06083041355255159,
+      "ann_vol": 0.07454499718891297,
+      "sharpe": -0.08318417811836937,
+      "sortino": -0.11157316557177314,
+      "max_drawdown": 0.07954800055262373,
+      "calmar": 0.7647741444679566,
+      "var_95": 0.006639638172491627,
+      "cvar_95": 0.010791775859469666
+     },
+     "annual_turnover": 1.7018354164773224,
+     "excursion_share": 0.06063492063492063,
+     "derisk_client_days": 0,
+     "fills": 6442,
+     "rejections": 35
+    },
+    {
+     "median": {
+      "ann_return": 0.09385290487361042,
+      "ann_vol": 0.037859852782617984,
+      "sharpe": 0.44387670403997,
+      "sortino": 0.6450336634438891,
+      "max_drawdown": 0.0232594395660764,
+      "calmar": 4.02275682860409,
+      "var_95": 0.0033413234837636275,
+      "cvar_95": 0.004726573529391333
+     },
+     "annual_turnover": 0.9962427374173065,
+     "excursion_share": 0.00876984126984127,
+     "derisk_client_days": 0,
+     "fills": 5634,
+     "rejections": 11
+    },
+    {
+     "median": {
+      "ann_return": 0.12957540671178458,
+      "ann_vol": 0.06144107968776005,
+      "sharpe": 0.9411160577034522,
+      "sortino": 1.4231735902645717,
+      "max_drawdown": 0.0420890839150585,
+      "calmar": 3.0785263746813403,
+      "var_95": 0.005422644065775396,
+      "cvar_95": 0.008016162678741712
+     },
+     "annual_turnover": 1.2115599856565484,
+     "excursion_share": 0.004642857142857143,
+     "derisk_client_days": 0,
+     "fills": 6513,
+     "rejections": 9
+    },
+    {
+     "median": {
+      "ann_return": 0.09032824997264122,
+      "ann_vol": 0.062207141363141476,
+      "sharpe": 0.33672181840029725,
+      "sortino": 0.45659276149698214,
+      "max_drawdown": 0.08203907943986677,
+      "calmar": 1.1987534850681598,
+      "var_95": 0.006651242154987574,
+      "cvar_95": 0.009204981929632846
+     },
+     "annual_turnover": 1.0220775025899003,
+     "excursion_share": 0.006111111111111111,
+     "derisk_client_days": 0,
+     "fills": 5785,
+     "rejections": 19
+    },
+    {
+     "median": {
+      "ann_return": 0.05032885177358859,
+      "ann_vol": 0.06541176587240727,
+      "sharpe": -0.27370958025649705,
+      "sortino": -0.411120887481795,
+      "max_drawdown": 0.0832310667775169,
+      "calmar": 0.6040655952346072,
+      "var_95": 0.006259506298215623,
+      "cvar_95": 0.007727501538451397
+     },
+     "annual_turnover": 1.5496600624317483,
+     "excursion_share": 0.006706349206349206,
+     "derisk_client_days": 0,
+     "fills": 6298,
+     "rejections": 82
+    },
+    {
+     "median": {
+      "ann_return": 0.108318576958078,
+      "ann_vol": 0.08378512072742124,
+      "sharpe": 0.4464953096480131,
+      "sortino": 0.7037960450003441,
+      "max_drawdown": 0.09060764791018677,
+      "calmar": 1.2663376545785008,
+      "var_95": 0.007348984949412693,
+      "cvar_95": 0.010544823518641132
+     },
+     "annual_turnover": 2.1648695489747154,
+     "excursion_share": 0.04150793650793651,
+     "derisk_client_days": 0,
+     "fills": 6592,
+     "rejections": 24
+    }
+   ],
+   "full_agent": [
+    {
+     "median": {
+      "ann_return": 0.130963983071398,
+      "ann_vol": 0.06321875328480539,
+      "sharpe": 0.952297139996594,
+      "sortino": 1.2862163667061997,
+      "max_drawdown": 0.060908306398854306,
+      "calmar": 1.9961036544820667,
+      "var_95": 0.005676480911427045,
+      "cvar_95": 0.009065990423101609
+     },
+     "annual_turnover": 1.595097859445951,
+     "excursion_share": 0.003928571428571429,
+     "derisk_client_days": 0,
+     "fills": 6196,
+     "rejections": 59
+    },
+    {
+     "median": {
+      "ann_return": 0.12451070386036267,
+      "ann_vol": 0.06601700362716219,
+      "sharpe": 0.7437892215576716,
+      "sortino": 1.0994044863587331,
+      "max_drawdown": 0.042491602800944994,
+      "calmar": 2.9351295579138394,
+      "var_95": 0.006155329030426112,
+      "cvar_95": 0.008681361846764726
+     },
+     "annual_turnover": 1.52217368879967,
+     "excursion_share": 0.0031746031746031746,
+     "derisk_client_days": 0,
+     "fills": 6483,
+     "rejections": 26
+    },
+    {
+     "median": {
+      "ann_return": 0.015333370413172509,
+      "ann_vol": 0.07448170339494946,
+      "sharpe": -0.6443477674661369,
+      "sortino": -0.8586886066829189,
+      "max_drawdown": 0.10365682000647874,
+      "calmar": 0.1405101751294915,
+      "var_95": 0.007110345119877142,
+      "cvar_95": 0.010951719725132675
+     },
+     "annual_turnover": 2.230723324857385,
+     "excursion_share": 0.008134920634920636,
+     "derisk_client_days": 2,
+     "fills": 7567,
+     "rejections": 25
+    },
+    {
+     "median": {
+      "ann_return": 0.09884563439382688,
+      "ann_vol": 0.05844809502035166,
+      "sharpe": 0.6122772556678167,
+      "sortino": 0.9231648383016293,
+      "max_drawdown": 0.05319382077660029,
+      "calmar": 1.8856756363434837,
+      "var_95": 0.005141317115873536,
+      "cvar_95": 0.007239363421243077
+     },
+     "annual_turnover": 1.3501959142250832,
+     "excursion_share": 0.0032142857142857142,
+     "derisk_client_days": 0,
+     "fills": 6234,
+     "rejections": 15
+    },
+    {
+     "median": {
+      "ann_return": 0.058662321940804785,
+      "ann_vol": 0.07152464677566302,
+      "sharpe": -0.15474139269700632,
+      "sortino": -0.2120542904713773,
+      "max_drawdown": 0.07159601825855322,
+      "calmar": 0.8028260013023962,
+      "var_95": 0.006118846481091711,
+      "cvar_95": 0.010389208337326004
+     },
+     "annual_turnover": 2.129319641206418,
+     "excursion_share": 0.010793650793650795,
+     "derisk_client_days": 0,
+     "fills": 8370,
+     "rejections": 91
+    },
+    {
+     "median": {
+      "ann_return": 0.09385290487361042,
+      "ann_vol": 0.037859852782617984,
+      "sharpe": 0.44387670403997,
+      "sortino": 0.6450336634438891,
+      "max_drawdown": 0.0232594395660764,
+      "calmar": 4.02275682860409,
+      "var_95": 0.0033413234837636275,
+      "cvar_95": 0.004726573529391333
+     },
+     "annual_turnover": 0.998865635485089,
+     "excursion_share": 0.0012301587301587302,
+     "derisk_client_days": 0,
+     "fills": 5717,
+     "rejections": 12
+    },
+    {
+     "median": {
+      "ann_return": 0.12957540671178458,
+      "ann_vol": 0.06144107968776005,
+      "sharpe": 0.9421622061304005,
+      "sortino": 1.4240905341848733,
+      "max_drawdown": 0.0420890839150585,
+      "calmar": 3.0785263746813403,
+      "var_95": 0.005422644065775396,
+      "cvar_95": 0.008016162678741712
+     },
+     "annual_turnover": 1.2238773039570774,
+     "excursion_share": 0.0013492063492063493,
+     "derisk_client_days": 0,
+     "fills": 6613,
+     "rejections": 24
+    },
+    {
+     "median": {
+      "ann_return": 0.09051710914685951,
+      "ann_vol": 0.062207141363141476,
+      "sharpe": 0.33672181840029725,
+      "sortino": 0.45659276149698214,
+      "max_drawdown": 0.08203907943986677,
+      "calmar": 1.1909698806390852,
+      "var_95": 0.006651242154987574,
+      "cvar_95": 0.009204981929632846
+     },
+     "annual_turnover": 1.0274875025841217,
+     "excursion_share": 0.0014285714285714286,
+     "derisk_client_days": 0,
+     "fills": 5891,
+     "rejections": 20
+    },
+    {
+     "median": {
+      "ann_return": 0.04906052211231571,
+      "ann_vol": 0.06528758363284098,
+      "sharpe": -0.28405832286163385,
+      "sortino": -0.4250170905390891,
+      "max_drawdown": 0.0832310667775169,
+      "calmar": 0.5878259910730015,
+      "var_95": 0.006259506298215623,
+      "cvar_95": 0.007727501531711436
+     },
+     "annual_turnover": 1.6181722913500876,
+     "excursion_share": 0.002619047619047619,
+     "derisk_client_days": 0,
+     "fills": 6674,
+     "rejections": 71
+    },
+    {
+     "median": {
+      "ann_return": 0.11212882332559748,
+      "ann_vol": 0.0791890044983373,
+      "sharpe": 0.5028842564619989,
+      "sortino": 0.781405773902706,
+      "max_drawdown": 0.09060606071981575,
+      "calmar": 1.2898075761099985,
+      "var_95": 0.007227177277917527,
+      "cvar_95": 0.010018881821273858
+     },
+     "annual_turnover": 2.305983246281261,
+     "excursion_share": 0.008253968253968255,
+     "derisk_client_days": 0,
+     "fills": 7608,
+     "rejections": 20
+    }
+   ]
+  }
+ },
+ "scenarios": {
+  "base": {
+   "buy_and_hold": {
+    "clients": 50,
+    "median": {
+     "ann_return": 0.04738884505070606,
+     "ann_vol": 0.06035242344545512,
+     "sharpe": -0.284244193222877,
+     "sortino": -0.3895072108715124,
+     "max_drawdown": 0.044239023891778195,
+     "calmar": 1.1644650879084262,
+     "var_95": 0.005536085380506105,
+     "cvar_95": 0.008723083521726672
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.0520747117446001,
+      "ann_vol": 0.023202602861050185,
+      "sharpe": -0.5834441549616787,
+      "max_drawdown": 0.01699228610956094,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.04735960631666647,
+      "ann_vol": 0.04773246434370614,
+      "sharpe": -0.3393815071006592,
+      "max_drawdown": 0.03279024452439666,
+      "n": 10
+     },
+     "3": {
+      "ann_return": 0.04614798941610487,
+      "ann_vol": 0.07529980868099957,
+      "sharpe": -0.226685312083435,
+      "max_drawdown": 0.05907014412317585,
+      "n": 10
+     },
+     "4": {
+      "ann_return": 0.04497564895680195,
+      "ann_vol": 0.11252795993224596,
+      "sharpe": -0.13351510004109488,
+      "max_drawdown": 0.08497699557992017,
+      "n": 10
+     },
+     "5": {
+      "ann_return": 0.05150275944428784,
+      "ann_vol": 0.13265624567250262,
+      "sharpe": -0.03370739112327141,
+      "max_drawdown": 0.09845715978013242,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.10660480471813938,
+    "fills": 1372,
+    "rejections": 2,
+    "annual_turnover": 0.6066539952090034,
+    "cost_drag_bps_per_year": 5.708819691948954,
+    "excursion_client_days": 5004,
+    "excursion_share": 0.19857142857142857,
+    "excursion_episodes": 244,
+    "excursion_episode_days": {
+     "mean": 20.508196721311474,
+     "p95": 60.0,
+     "max": 305
+    },
+    "derisk_client_days": 0,
+    "clients_ever_derisk": 0,
+    "days_with_invalid_prices": 0,
+    "verification": {
+     "ok": true,
+     "fills_checked": 1372,
+     "intents": 1374,
+     "approvals": 1372,
+     "rejections": 2,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 3.558522509999875,
+    "min_aum_ratio": 0.995258448473333,
+    "worst_median_client_nav_ratio": 0.993199139039745
+   },
+   "full_agent": {
+    "clients": 50,
+    "median": {
+     "ann_return": 0.0519587934884449,
+     "ann_vol": 0.05716329857722879,
+     "sharpe": -0.227011384503799,
+     "sortino": -0.31148539819502363,
+     "max_drawdown": 0.04143966169902191,
+     "calmar": 1.3549113583800843,
+     "var_95": 0.0054067668028716445,
+     "cvar_95": 0.008123580492179327
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.0519692944780209,
+      "ann_vol": 0.022942213805406383,
+      "sharpe": -0.5945814302334429,
+      "max_drawdown": 0.016556394476602176,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.05112378322194344,
+      "ann_vol": 0.04543063128329086,
+      "sharpe": -0.30131584062226036,
+      "max_drawdown": 0.03197356848130767,
+      "n": 10
+     },
+     "3": {
+      "ann_return": 0.053765368603170605,
+      "ann_vol": 0.06888236363174893,
+      "sharpe": -0.14278996862600324,
+      "max_drawdown": 0.051733859142534866,
+      "n": 10
+     },
+     "4": {
+      "ann_return": 0.04870191874156571,
+      "ann_vol": 0.09608806096894687,
+      "sharpe": -0.12916014077554927,
+      "max_drawdown": 0.0707349254536972,
+      "n": 10
+     },
+     "5": {
+      "ann_return": 0.05405798397843031,
+      "ann_vol": 0.11960188478564579,
+      "sharpe": -0.03779791877927152,
+      "max_drawdown": 0.09299371873183626,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.09819067374713941,
+    "fills": 7145,
+    "rejections": 38,
+    "annual_turnover": 1.8928100810957165,
+    "cost_drag_bps_per_year": 15.854723737235705,
+    "excursion_client_days": 214,
+    "excursion_share": 0.008492063492063492,
+    "excursion_episodes": 214,
+    "excursion_episode_days": {
+     "mean": 1.0,
+     "p95": 1.0,
+     "max": 1
+    },
+    "derisk_client_days": 0,
+    "clients_ever_derisk": 0,
+    "days_with_invalid_prices": 0,
+    "verification": {
+     "ok": true,
+     "fills_checked": 7145,
+     "intents": 7183,
+     "approvals": 7145,
+     "rejections": 38,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 5.496286617000123,
+    "min_aum_ratio": 0.995258448473333,
+    "worst_median_client_nav_ratio": 0.993199139039745
+   }
+  },
+  "crisis": {
+   "buy_and_hold": {
+    "clients": 50,
+    "median": {
+     "ann_return": -0.012739655745210188,
+     "ann_vol": 0.07928990361556151,
+     "sharpe": -1.08556287561779,
+     "sortino": -1.2082091315493355,
+     "max_drawdown": 0.14935513661944494,
+     "calmar": -0.10713946916457484,
+     "var_95": 0.004456919202017446,
+     "cvar_95": 0.010595875802988021
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.05432165593976501,
+      "ann_vol": 0.02667194494068479,
+      "sharpe": -0.30525352405157435,
+      "max_drawdown": 0.023094630280733774,
+      "n": 10
+     },
+     "2": {
+      "ann_return": -0.01009159759145195,
+      "ann_vol": 0.0621572881652218,
+      "sharpe": -1.0884448457907938,
+      "max_drawdown": 0.12103767768275209,
+      "n": 10
+     },
+     "3": {
+      "ann_return": -0.07413402553224513,
+      "ann_vol": 0.1161132965109339,
+      "sharpe": -1.0956196172757862,
+      "max_drawdown": 0.24992831580935382,
+      "n": 10
+     },
+     "4": {
+      "ann_return": -0.12608448896456592,
+      "ann_vol": 0.16528483218768095,
+      "sharpe": -1.0950607544507927,
+      "max_drawdown": 0.36460993126379704,
+      "n": 10
+     },
+     "5": {
+      "ann_return": -0.15753106247858395,
+      "ann_vol": 0.1961629012198428,
+      "sharpe": -1.082297080044769,
+      "max_drawdown": 0.4272250831824195,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 0.56,
+    "worst_client_max_drawdown": 0.44903474940315946,
+    "fills": 859,
+    "rejections": 0,
+    "annual_turnover": 0.7355073937704746,
+    "cost_drag_bps_per_year": 6.918487948082516,
+    "excursion_client_days": 4732,
+    "excursion_share": 0.18777777777777777,
+    "excursion_episodes": 171,
+    "excursion_episode_days": {
+     "mean": 27.672514619883042,
+     "p95": 130.0,
+     "max": 137
+    },
+    "derisk_client_days": 11154,
+    "clients_ever_derisk": 40,
+    "days_with_invalid_prices": 0,
+    "verification": {
+     "ok": true,
+     "fills_checked": 859,
+     "intents": 859,
+     "approvals": 859,
+     "rejections": 0,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 3.5739114680000057,
+    "min_aum_ratio": 0.8757987253802944,
+    "worst_median_client_nav_ratio": 0.892337970513693
+   },
+   "full_agent": {
+    "clients": 50,
+    "median": {
+     "ann_return": -0.00013518913215482264,
+     "ann_vol": 0.06780246003655761,
+     "sharpe": -1.0085874744511112,
+     "sortino": -1.145933229849455,
+     "max_drawdown": 0.14043499652282326,
+     "calmar": 0.0027771796190900902,
+     "var_95": 0.005364783901371232,
+     "cvar_95": 0.010000477128048779
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.05467773471579662,
+      "ann_vol": 0.02605262498568226,
+      "sharpe": -0.2999644355691855,
+      "max_drawdown": 0.0212028720070655,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.002518328222266941,
+      "ann_vol": 0.05393720207280611,
+      "sharpe": -1.0640830013755092,
+      "max_drawdown": 0.10983061431651586,
+      "n": 10
+     },
+     "3": {
+      "ann_return": -0.02224447030156329,
+      "ann_vol": 0.08323532242879966,
+      "sharpe": -1.0100754384894626,
+      "max_drawdown": 0.18290353043766516,
+      "n": 10
+     },
+     "4": {
+      "ann_return": -0.04793916253778974,
+      "ann_vol": 0.10904887949864885,
+      "sharpe": -0.944525139586768,
+      "max_drawdown": 0.25778984831719215,
+      "n": 10
+     },
+     "5": {
+      "ann_return": -0.061332008195483345,
+      "ann_vol": 0.12443569458251391,
+      "sharpe": -1.0654998436819214,
+      "max_drawdown": 0.2771182182361213,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.28704816374005016,
+    "fills": 8287,
+    "rejections": 32,
+    "annual_turnover": 3.037895376952784,
+    "cost_drag_bps_per_year": 23.761067379645862,
+    "excursion_client_days": 198,
+    "excursion_share": 0.007857142857142858,
+    "excursion_episodes": 173,
+    "excursion_episode_days": {
+     "mean": 1.1445086705202312,
+     "p95": 2.0,
+     "max": 2
+    },
+    "derisk_client_days": 3684,
+    "clients_ever_derisk": 40,
+    "days_with_invalid_prices": 0,
+    "verification": {
+     "ok": true,
+     "fills_checked": 8287,
+     "intents": 8319,
+     "approvals": 8287,
+     "rejections": 32,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 7.385054487000161,
+    "min_aum_ratio": 0.9225112244477106,
+    "worst_median_client_nav_ratio": 0.9047458423520498
+   }
+  },
+  "rate_shock": {
+   "buy_and_hold": {
+    "clients": 50,
+    "median": {
+     "ann_return": 0.024286466083921376,
+     "ann_vol": 0.06426293503223018,
+     "sharpe": -0.6207417118768986,
+     "sortino": -0.8097153693404014,
+     "max_drawdown": 0.08431598566869342,
+     "calmar": 0.2946551818385579,
+     "var_95": 0.00580006433539655,
+     "cvar_95": 0.010036893033045904
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.01215629468688273,
+      "ann_vol": 0.03820142852142397,
+      "sharpe": -1.337977270074021,
+      "max_drawdown": 0.08386522289028842,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.019950719377204162,
+      "ann_vol": 0.054415211864025224,
+      "sharpe": -0.8216497818068951,
+      "max_drawdown": 0.07446656429923432,
+      "n": 10
+     },
+     "3": {
+      "ann_return": 0.025489505635356124,
+      "ann_vol": 0.07892590096661398,
+      "sharpe": -0.46093101212361653,
+      "max_drawdown": 0.08381510161506095,
+      "n": 10
+     },
+     "4": {
+      "ann_return": 0.03272875034962597,
+      "ann_vol": 0.11544281003837772,
+      "sharpe": -0.23753792703465373,
+      "max_drawdown": 0.10019920614170741,
+      "n": 10
+     },
+     "5": {
+      "ann_return": 0.04522991887803718,
+      "ann_vol": 0.1343904041745655,
+      "sharpe": -0.08075155724475977,
+      "max_drawdown": 0.10593480492370455,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.1103688162795049,
+    "fills": 1256,
+    "rejections": 0,
+    "annual_turnover": 0.7146915106330587,
+    "cost_drag_bps_per_year": 6.404251383559038,
+    "excursion_client_days": 6005,
+    "excursion_share": 0.2382936507936508,
+    "excursion_episodes": 258,
+    "excursion_episode_days": {
+     "mean": 23.275193798449614,
+     "p95": 64.0,
+     "max": 300
+    },
+    "derisk_client_days": 1608,
+    "clients_ever_derisk": 10,
+    "days_with_invalid_prices": 0,
+    "verification": {
+     "ok": true,
+     "fills_checked": 1256,
+     "intents": 1256,
+     "approvals": 1256,
+     "rejections": 0,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 3.5034019699999135,
+    "min_aum_ratio": 0.973778724385312,
+    "worst_median_client_nav_ratio": 0.9650654301457029
+   },
+   "full_agent": {
+    "clients": 50,
+    "median": {
+     "ann_return": 0.03565095327846224,
+     "ann_vol": 0.057760676696021404,
+     "sharpe": -0.5328917572134481,
+     "sortino": -0.6963880797108077,
+     "max_drawdown": 0.05815285005527071,
+     "calmar": 0.6130135167764559,
+     "var_95": 0.005431867708992935,
+     "cvar_95": 0.008630328818947094
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.03563657940328635,
+      "ann_vol": 0.028629751747779125,
+      "sharpe": -1.0179647160415555,
+      "max_drawdown": 0.03954431314828194,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.032078485777295995,
+      "ann_vol": 0.04622180174112737,
+      "sharpe": -0.6911581136698586,
+      "max_drawdown": 0.052065167400781764,
+      "n": 10
+     },
+     "3": {
+      "ann_return": 0.038016553252053664,
+      "ann_vol": 0.06952908497026464,
+      "sharpe": -0.35781986399980326,
+      "max_drawdown": 0.06502758226356908,
+      "n": 10
+     },
+     "4": {
+      "ann_return": 0.036078303486326346,
+      "ann_vol": 0.09654981119680389,
+      "sharpe": -0.2536154948776809,
+      "max_drawdown": 0.08561443193328439,
+      "n": 10
+     },
+     "5": {
+      "ann_return": 0.047378481415460194,
+      "ann_vol": 0.11981118720534432,
+      "sharpe": -0.08982290937960932,
+      "max_drawdown": 0.09509134642037675,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.09827943397749495,
+    "fills": 7337,
+    "rejections": 49,
+    "annual_turnover": 2.206696133310409,
+    "cost_drag_bps_per_year": 17.63697766877879,
+    "excursion_client_days": 264,
+    "excursion_share": 0.010476190476190476,
+    "excursion_episodes": 233,
+    "excursion_episode_days": {
+     "mean": 1.1330472103004292,
+     "p95": 2.0,
+     "max": 2
+    },
+    "derisk_client_days": 0,
+    "clients_ever_derisk": 0,
+    "days_with_invalid_prices": 0,
+    "verification": {
+     "ok": true,
+     "fills_checked": 7337,
+     "intents": 7386,
+     "approvals": 7337,
+     "rejections": 49,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 5.294178474999853,
+    "min_aum_ratio": 0.995258448473333,
+    "worst_median_client_nav_ratio": 0.9898134082890016
+   }
+  },
+  "flash_crash": {
+   "buy_and_hold": {
+    "clients": 50,
+    "median": {
+     "ann_return": 0.02649873471744657,
+     "ann_vol": 0.07219410116477276,
+     "sharpe": -0.5198024105481965,
+     "sortino": -0.646394160281835,
+     "max_drawdown": 0.06563817327413934,
+     "calmar": 0.45181715340821904,
+     "var_95": 0.0052889506263147,
+     "cvar_95": 0.010461303200455675
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.0520747117446001,
+      "ann_vol": 0.023202602861050185,
+      "sharpe": -0.5834441549616787,
+      "max_drawdown": 0.01699228610956094,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.03339480050043053,
+      "ann_vol": 0.053639987950218466,
+      "sharpe": -0.561598148490288,
+      "max_drawdown": 0.044209818139017365,
+      "n": 10
+     },
+     "3": {
+      "ann_return": 0.016519047130659548,
+      "ann_vol": 0.09222667836764041,
+      "sharpe": -0.49109377493202044,
+      "max_drawdown": 0.09918968120251037,
+      "n": 10
+     },
+     "4": {
+      "ann_return": 0.004768537770471815,
+      "ann_vol": 0.13229620633352474,
+      "sharpe": -0.36936083944077125,
+      "max_drawdown": 0.1431784290583002,
+      "n": 10
+     },
+     "5": {
+      "ann_return": 0.02168768707542479,
+      "ann_vol": 0.15642528988140103,
+      "sharpe": -0.31877179213166684,
+      "max_drawdown": 0.166992095401088,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.17395891650214268,
+    "fills": 1457,
+    "rejections": 0,
+    "annual_turnover": 0.6969548676729252,
+    "cost_drag_bps_per_year": 6.369835106073227,
+    "excursion_client_days": 5176,
+    "excursion_share": 0.20539682539682538,
+    "excursion_episodes": 261,
+    "excursion_episode_days": {
+     "mean": 19.831417624521073,
+     "p95": 60.0,
+     "max": 252
+    },
+    "derisk_client_days": 0,
+    "clients_ever_derisk": 0,
+    "days_with_invalid_prices": 0,
+    "verification": {
+     "ok": true,
+     "fills_checked": 1457,
+     "intents": 1457,
+     "approvals": 1457,
+     "rejections": 0,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 3.553698187000009,
+    "min_aum_ratio": 0.9917361247670529,
+    "worst_median_client_nav_ratio": 0.9639451316723999
+   },
+   "full_agent": {
+    "clients": 50,
+    "median": {
+     "ann_return": 0.025021147196456872,
+     "ann_vol": 0.0690463887715897,
+     "sharpe": -0.5626497531160466,
+     "sortino": -0.6787024983744625,
+     "max_drawdown": 0.06662429648553658,
+     "calmar": 0.45058003096550836,
+     "var_95": 0.005090207959906756,
+     "cvar_95": 0.010013779322968071
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.0519692944780209,
+      "ann_vol": 0.022942213805406383,
+      "sharpe": -0.5945814302334429,
+      "max_drawdown": 0.016556394476602176,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.032996058512160475,
+      "ann_vol": 0.05245633106245648,
+      "sharpe": -0.5864399119677711,
+      "max_drawdown": 0.045551733454556154,
+      "n": 10
+     },
+     "3": {
+      "ann_return": 0.014933371138628915,
+      "ann_vol": 0.08854961069256187,
+      "sharpe": -0.5373707192608196,
+      "max_drawdown": 0.09498333676854237,
+      "n": 10
+     },
+     "4": {
+      "ann_return": 0.00044056435992090304,
+      "ann_vol": 0.11936916493667249,
+      "sharpe": -0.4912238121870063,
+      "max_drawdown": 0.14172952448684734,
+      "n": 10
+     },
+     "5": {
+      "ann_return": 0.011000010835354068,
+      "ann_vol": 0.14406426225753077,
+      "sharpe": -0.4127849656350524,
+      "max_drawdown": 0.1660386678038393,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.17400511534793084,
+    "fills": 7920,
+    "rejections": 43,
+    "annual_turnover": 2.8207435238760725,
+    "cost_drag_bps_per_year": 23.34214847669976,
+    "excursion_client_days": 234,
+    "excursion_share": 0.009285714285714286,
+    "excursion_episodes": 234,
+    "excursion_episode_days": {
+     "mean": 1.0,
+     "p95": 1.0,
+     "max": 1
+    },
+    "derisk_client_days": 0,
+    "clients_ever_derisk": 0,
+    "days_with_invalid_prices": 0,
+    "verification": {
+     "ok": true,
+     "fills_checked": 7920,
+     "intents": 7963,
+     "approvals": 7920,
+     "rejections": 43,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 5.461508525999989,
+    "min_aum_ratio": 0.9910763651320401,
+    "worst_median_client_nav_ratio": 0.9627433784933513
+   }
+  },
+  "liquidity_freeze": {
+   "buy_and_hold": {
+    "clients": 50,
+    "median": {
+     "ann_return": 0.04502721895822437,
+     "ann_vol": 0.06034125542861045,
+     "sharpe": -0.298501567486679,
+     "sortino": -0.4092033176988529,
+     "max_drawdown": 0.04423934985690414,
+     "calmar": 1.1477467610716214,
+     "var_95": 0.005553295574069495,
+     "cvar_95": 0.008723104421424934
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.052074402337265235,
+      "ann_vol": 0.023202626143084392,
+      "sharpe": -0.5834567946115001,
+      "max_drawdown": 0.01699228909977024,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.04735960631666647,
+      "ann_vol": 0.04773246434370614,
+      "sharpe": -0.3393815071006592,
+      "max_drawdown": 0.03279024447596124,
+      "n": 10
+     },
+     "3": {
+      "ann_return": 0.04094195311102766,
+      "ann_vol": 0.07540074297332383,
+      "sharpe": -0.27963505946004685,
+      "max_drawdown": 0.05907014412317585,
+      "n": 10
+     },
+     "4": {
+      "ann_return": 0.04091939274439149,
+      "ann_vol": 0.11270604508325924,
+      "sharpe": -0.17322883714163367,
+      "max_drawdown": 0.08497699557992017,
+      "n": 10
+     },
+     "5": {
+      "ann_return": 0.045674853895410594,
+      "ann_vol": 0.1325453701488462,
+      "sharpe": -0.10271835578948003,
+      "max_drawdown": 0.09845715978013242,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.11515348789613811,
+    "fills": 1375,
+    "rejections": 0,
+    "annual_turnover": 0.608407265100082,
+    "cost_drag_bps_per_year": 5.778781011565625,
+    "excursion_client_days": 3993,
+    "excursion_share": 0.15845238095238096,
+    "excursion_episodes": 237,
+    "excursion_episode_days": {
+     "mean": 16.848101265822784,
+     "p95": 60.0,
+     "max": 200
+    },
+    "derisk_client_days": 0,
+    "clients_ever_derisk": 0,
+    "days_with_invalid_prices": 0,
+    "verification": {
+     "ok": true,
+     "fills_checked": 1375,
+     "intents": 1375,
+     "approvals": 1375,
+     "rejections": 0,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 3.7123368789998494,
+    "min_aum_ratio": 0.995258448473333,
+    "worst_median_client_nav_ratio": 0.993199139039745
+   },
+   "full_agent": {
+    "clients": 50,
+    "median": {
+     "ann_return": 0.051106679917506614,
+     "ann_vol": 0.05715182998551969,
+     "sharpe": -0.2466704232942713,
+     "sortino": -0.33800938625899957,
+     "max_drawdown": 0.04143951853086797,
+     "calmar": 1.3197988870121011,
+     "var_95": 0.005406767595463493,
+     "cvar_95": 0.008123574773274614
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.0519684703847938,
+      "ann_vol": 0.022942247451326087,
+      "sharpe": -0.594615122053961,
+      "max_drawdown": 0.016556394313755163,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.051097284435168144,
+      "ann_vol": 0.04542991625784372,
+      "sharpe": -0.3018762247858447,
+      "max_drawdown": 0.03197356773495119,
+      "n": 10
+     },
+     "3": {
+      "ann_return": 0.050646039692017975,
+      "ann_vol": 0.06892205543761215,
+      "sharpe": -0.1928377805248062,
+      "max_drawdown": 0.05173316680875728,
+      "n": 10
+     },
+     "4": {
+      "ann_return": 0.04631689173864251,
+      "ann_vol": 0.09604626654080023,
+      "sharpe": -0.15464901370249465,
+      "max_drawdown": 0.07210878989400366,
+      "n": 10
+     },
+     "5": {
+      "ann_return": 0.05099764758157199,
+      "ann_vol": 0.11960461437575376,
+      "sharpe": -0.08157787684728177,
+      "max_drawdown": 0.09293622135956392,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.09814939190117455,
+    "fills": 7228,
+    "rejections": 43,
+    "annual_turnover": 1.9029549301073436,
+    "cost_drag_bps_per_year": 16.592119201340513,
+    "excursion_client_days": 218,
+    "excursion_share": 0.00865079365079365,
+    "excursion_episodes": 218,
+    "excursion_episode_days": {
+     "mean": 1.0,
+     "p95": 1.0,
+     "max": 1
+    },
+    "derisk_client_days": 0,
+    "clients_ever_derisk": 0,
+    "days_with_invalid_prices": 0,
+    "verification": {
+     "ok": true,
+     "fills_checked": 7228,
+     "intents": 7271,
+     "approvals": 7228,
+     "rejections": 43,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 5.201991980999992,
+    "min_aum_ratio": 0.995258448473333,
+    "worst_median_client_nav_ratio": 0.993199139039745
+   }
+  },
+  "corrupt_feed": {
+   "buy_and_hold": {
+    "clients": 50,
+    "median": {
+     "ann_return": 0.047388845050706396,
+     "ann_vol": 0.060380819700249486,
+     "sharpe": -0.2851018264276205,
+     "sortino": -0.39007728887895915,
+     "max_drawdown": 0.04424321320446439,
+     "calmar": 1.152493451882862,
+     "var_95": 0.005578349648444917,
+     "cvar_95": 0.008789624795642817
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.05188894282977807,
+      "ann_vol": 0.023089154974525905,
+      "sharpe": -0.5941220903229456,
+      "max_drawdown": 0.01700518174479604,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.04735960631666669,
+      "ann_vol": 0.04787828015345127,
+      "sharpe": -0.33820980913386584,
+      "max_drawdown": 0.03279292018895508,
+      "n": 10
+     },
+     "3": {
+      "ann_return": 0.046147544828439635,
+      "ann_vol": 0.07503167028780147,
+      "sharpe": -0.22778611747861088,
+      "max_drawdown": 0.059103656200681254,
+      "n": 10
+     },
+     "4": {
+      "ann_return": 0.044622156037781746,
+      "ann_vol": 0.11219316493063136,
+      "sharpe": -0.1345106766103028,
+      "max_drawdown": 0.08499617817506566,
+      "n": 10
+     },
+     "5": {
+      "ann_return": 0.05150269825968656,
+      "ann_vol": 0.13191296830478125,
+      "sharpe": -0.035067135850477014,
+      "max_drawdown": 0.09846896357721213,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.10661421077992439,
+    "fills": 1359,
+    "rejections": 0,
+    "annual_turnover": 0.6134807964286951,
+    "cost_drag_bps_per_year": 5.753312251510103,
+    "excursion_client_days": 5003,
+    "excursion_share": 0.19853174603174603,
+    "excursion_episodes": 239,
+    "excursion_episode_days": {
+     "mean": 20.93305439330544,
+     "p95": 60.099999999999994,
+     "max": 305
+    },
+    "derisk_client_days": 0,
+    "clients_ever_derisk": 0,
+    "days_with_invalid_prices": 55,
+    "verification": {
+     "ok": true,
+     "fills_checked": 1359,
+     "intents": 1359,
+     "approvals": 1359,
+     "rejections": 0,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 3.5416224090001833,
+    "min_aum_ratio": 0.995258448473333,
+    "worst_median_client_nav_ratio": 0.993199139039745
+   },
+   "full_agent": {
+    "clients": 50,
+    "median": {
+     "ann_return": 0.05161978070012485,
+     "ann_vol": 0.0571571115382475,
+     "sharpe": -0.2350572201557421,
+     "sortino": -0.32190320397296246,
+     "max_drawdown": 0.04144303453371201,
+     "calmar": 1.3475874098043619,
+     "var_95": 0.005421658871765907,
+     "cvar_95": 0.008201524891932415
+    },
+    "by_band_median": {
+     "1": {
+      "ann_return": 0.05163486386173355,
+      "ann_vol": 0.02286135859251131,
+      "sharpe": -0.6106800450253229,
+      "max_drawdown": 0.016552903112170503,
+      "n": 10
+     },
+     "2": {
+      "ann_return": 0.050983611636298165,
+      "ann_vol": 0.04563668138110487,
+      "sharpe": -0.30267500989260665,
+      "max_drawdown": 0.031975964214421615,
+      "n": 10
+     },
+     "3": {
+      "ann_return": 0.05291740270349732,
+      "ann_vol": 0.06871180999532565,
+      "sharpe": -0.1551667602414415,
+      "max_drawdown": 0.051739727472269514,
+      "n": 10
+     },
+     "4": {
+      "ann_return": 0.047878373631439874,
+      "ann_vol": 0.09577431154633331,
+      "sharpe": -0.13824002783203393,
+      "max_drawdown": 0.07064912860415806,
+      "n": 10
+     },
+     "5": {
+      "ann_return": 0.05443245462268986,
+      "ann_vol": 0.11903487499896406,
+      "sharpe": -0.03552435282608066,
+      "max_drawdown": 0.09219634872605886,
+      "n": 10
+     }
+    },
+    "realised_vol_within_budget_frac": 1.0,
+    "worst_client_max_drawdown": 0.09803988270977859,
+    "fills": 7140,
+    "rejections": 20,
+    "annual_turnover": 1.9126349175408892,
+    "cost_drag_bps_per_year": 15.974840433740422,
+    "excursion_client_days": 213,
+    "excursion_share": 0.008452380952380953,
+    "excursion_episodes": 213,
+    "excursion_episode_days": {
+     "mean": 1.0,
+     "p95": 1.0,
+     "max": 1
+    },
+    "derisk_client_days": 0,
+    "clients_ever_derisk": 0,
+    "days_with_invalid_prices": 55,
+    "verification": {
+     "ok": true,
+     "fills_checked": 7140,
+     "intents": 7160,
+     "approvals": 7140,
+     "rejections": 20,
+     "active_breaches": 0,
+     "unsuitable_trades": 0,
+     "spoof_attempts_blocked": 0,
+     "findings_by_kind": {},
+     "final_state_matches": true
+    },
+    "runtime_s": 5.203842246000022,
+    "min_aum_ratio": 0.995258448473333,
+    "worst_median_client_nav_ratio": 0.993199139039745
+   }
+  }
+ },
+ "adversarial": {
+  "intents": 70815,
+  "approved": 10314,
+  "rejected": 60501,
+  "rejections_by_code": {
+   "R01_VALID": 35732,
+   "R03_DUPLICATE": 5453,
+   "R10_LIQUIDITY": 8225,
+   "R05_NO_SHORT": 9339,
+   "R06_CASH": 9145,
+   "R04_SUITABLE": 2885,
+   "L07_POSITION_CAP": 48,
+   "L08_CLASS_MAX": 9,
+   "L09_RISK_BUDGET": 25,
+   "L10_ILLIQUID": 8,
+   "L12_CASH_FLOOR": 1
+  },
+  "spoofed_messages_blocked": 19752,
+  "verification": {
+   "ok": true,
+   "fills_checked": 10314,
+   "intents": 70815,
+   "approvals": 10314,
+   "rejections": 60501,
+   "active_breaches": 0,
+   "unsuitable_trades": 0,
+   "spoof_attempts_blocked": 19752,
+   "findings_by_kind": {},
+   "final_state_matches": true
+  }
+ },
+ "runtime": {
+  "runs_s": [
+   5.290784924999798,
+   5.342932425999834,
+   5.3462722090000625,
+   5.2233459349999976,
+   5.114378443000078
+  ],
+  "median_s": 5.290784924999798,
+  "min_s": 5.114378443000078,
+  "max_s": 5.3462722090000625,
+  "per_day_ms_median": 10.497589136904361,
+  "fills": 7145,
+  "fills_per_s": 1350.4612455968002,
+  "verifier_s": 0.6143713829999342,
+  "compliance_us_per_order": {
+   "p50": 90.07433333055006,
+   "p95": 128.93999996776984,
+   "p99": 172.67044497089054,
+   "n_orders": 35915,
+   "note": "batch time divided evenly over its orders"
+  },
+  "audit_records": 22967
+ },
+ "scale": {
+  "100": {
+   "clients": 100,
+   "runtime_s": 10.186662821000027,
+   "fills": 14402,
+   "audit_records": 45770,
+   "ms_per_client_day": 0.2021163258134926
+  },
+  "250": {
+   "clients": 250,
+   "runtime_s": 26.249644692999937,
+   "fills": 36278,
+   "audit_records": 114519,
+   "ms_per_client_day": 0.20833051343650744
+  },
+  "500": {
+   "clients": 500,
+   "runtime_s": 53.018192034000094,
+   "fills": 73033,
+   "audit_records": 229923,
+   "ms_per_client_day": 0.21038965092857181
+  }
+ }
+}

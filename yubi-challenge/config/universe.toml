@@ -1,0 +1,176 @@
+# Synthetic investment universe. NONE of these instruments is a real security.
+# Market-model parameters are annualised unless stated otherwise.
+#
+# risk_rating : 1 (lowest) .. 5 (highest); compared against client's max_instrument_risk
+# max_weight  : hard per-instrument cap as a fraction of NAV
+# adv_inr     : average daily traded value in rupees (liquidity / market impact)
+# model       : "cash" | "bond" | "equity"
+
+[[instrument]]
+id = "CASH_LIQUID"
+name = "Synthetic Liquid Fund"
+asset_class = "CASH"
+risk_rating = 1
+max_weight = 1.0
+illiquid = false
+international = false
+tags = []
+adv_inr = 5.0e10
+half_spread_bps = 0.5
+model = "cash"
+params = {}
+
+[[instrument]]
+id = "GSEC_SHORT"
+name = "Synthetic Short Govt Bond Index"
+asset_class = "FIXED_INCOME"
+risk_rating = 1
+max_weight = 0.60
+illiquid = false
+international = false
+tags = []
+adv_inr = 2.0e10
+half_spread_bps = 2.0
+model = "bond"
+params = { curve = "short", spread = "none", duration = 1.8, convexity = 4.0, idio_vol = 0.003 }
+
+[[instrument]]
+id = "GSEC_LONG"
+name = "Synthetic Long Govt Bond Index"
+asset_class = "FIXED_INCOME"
+risk_rating = 2
+max_weight = 0.40
+illiquid = false
+international = false
+tags = []
+adv_inr = 1.5e10
+half_spread_bps = 3.0
+model = "bond"
+params = { curve = "long", spread = "none", duration = 7.5, convexity = 70.0, idio_vol = 0.004 }
+
+[[instrument]]
+id = "CORP_AAA"
+name = "Synthetic AAA Corporate Bond Index"
+asset_class = "FIXED_INCOME"
+risk_rating = 2
+max_weight = 0.35
+illiquid = false
+international = false
+tags = []
+adv_inr = 2.0e9
+half_spread_bps = 8.0
+model = "bond"
+params = { curve = "long", spread = "aaa", duration = 4.0, convexity = 20.0, idio_vol = 0.006 }
+
+[[instrument]]
+id = "CORP_HY"
+name = "Synthetic High-Yield Credit Index"
+asset_class = "FIXED_INCOME"
+risk_rating = 4
+max_weight = 0.10
+illiquid = true
+international = false
+tags = ["esg_flagged"]
+adv_inr = 3.0e7
+half_spread_bps = 40.0
+model = "bond"
+params = { curve = "short", spread = "hy", duration = 3.0, convexity = 12.0, idio_vol = 0.02 }
+
+[[instrument]]
+id = "EQ_LARGE"
+name = "Synthetic Domestic Large-Cap Index"
+asset_class = "EQUITY"
+risk_rating = 3
+max_weight = 0.40
+illiquid = false
+international = false
+tags = []
+adv_inr = 5.0e9
+half_spread_bps = 3.0
+model = "equity"
+params = { alpha = 0.0, beta = 1.0, idio_vol = 0.04, jump_prob = 0.0, jump_size = 0.0 }
+
+[[instrument]]
+id = "EQ_MID"
+name = "Synthetic Domestic Mid-Cap Index"
+asset_class = "EQUITY"
+risk_rating = 4
+max_weight = 0.20
+illiquid = false
+international = false
+tags = []
+adv_inr = 8.0e8
+half_spread_bps = 8.0
+model = "equity"
+params = { alpha = 0.01, beta = 1.15, idio_vol = 0.08, jump_prob = 0.0, jump_size = 0.0 }
+
+[[instrument]]
+id = "EQ_SMALL"
+name = "Synthetic Domestic Small-Cap Index"
+asset_class = "EQUITY"
+risk_rating = 5
+max_weight = 0.10
+illiquid = true
+international = false
+tags = []
+adv_inr = 6.0e7
+half_spread_bps = 20.0
+model = "equity"
+params = { alpha = 0.015, beta = 1.3, idio_vol = 0.12, jump_prob = 0.0, jump_size = 0.0 }
+
+[[instrument]]
+id = "EQ_INTL"
+name = "Synthetic International Equity Index"
+asset_class = "EQUITY"
+risk_rating = 4
+max_weight = 0.20
+illiquid = false
+international = true
+tags = []
+adv_inr = 1.0e9
+half_spread_bps = 10.0
+model = "equity"
+params = { alpha = -0.01, beta = 0.7, idio_vol = 0.10, jump_prob = 0.0, jump_size = 0.0 }
+
+[[instrument]]
+id = "GOLD"
+name = "Synthetic Gold Tracker"
+asset_class = "COMMODITY"
+risk_rating = 3
+max_weight = 0.12
+illiquid = false
+international = false
+tags = []
+adv_inr = 2.0e9
+half_spread_bps = 5.0
+model = "equity"
+# beta_stress < 0: gold tends to rally when the equity factor falls in stress regimes
+params = { alpha = 0.07, beta = 0.0, beta_stress = -0.2, idio_vol = 0.14, jump_prob = 0.0, jump_size = 0.0 }
+
+[[instrument]]
+id = "REIT"
+name = "Synthetic REIT Index"
+asset_class = "REAL_ESTATE"
+risk_rating = 4
+max_weight = 0.08
+illiquid = true
+international = false
+tags = []
+adv_inr = 4.0e7
+half_spread_bps = 30.0
+model = "equity"
+params = { alpha = 0.02, beta = 0.6, idio_vol = 0.10, jump_prob = 0.0, jump_size = 0.0 }
+
+[[instrument]]
+id = "SPEC_GROWTH"
+name = "Synthetic Speculative Thematic Basket"
+asset_class = "EQUITY"
+risk_rating = 5
+max_weight = 0.05
+illiquid = true
+international = false
+tags = ["speculative", "esg_flagged"]
+adv_inr = 3.0e7
+half_spread_bps = 30.0
+model = "equity"
+params = { alpha = 0.06, beta = 1.6, idio_vol = 0.35, jump_prob = 0.004, jump_size = -0.15 }

@@ -1,0 +1,57 @@
+# Synthetic market generator parameters (annualised unless stated).
+# The generated data is SYNTHETIC and labelled as such everywhere it is shown.
+
+[simulation]
+trading_days_per_year = 252
+horizon_days = 504          # two years
+burn_in_days = 250          # history available to agents before day 0 (risk-model warm-up)
+
+[regime]                    # 2-state Markov chain, daily transition probabilities
+p_calm_to_stress = 0.004    # ~ one stress episode per year on average
+p_stress_to_calm = 0.0167   # mean stress duration ~ 60 trading days
+
+[factor]                    # common equity factor
+mu_calm = 0.13
+mu_stress = -0.30
+vol_calm = 0.13
+vol_stress = 0.32
+t_dof = 5                   # Student-t shocks (fat tails), standardised to unit variance
+
+[rates]
+rho_short_long = 0.7
+[rates.short]
+y0 = 0.065
+theta = 0.065
+kappa = 0.6
+sigma_calm = 0.008
+sigma_stress = 0.015
+[rates.long]
+y0 = 0.072
+theta = 0.072
+kappa = 0.4
+sigma_calm = 0.007
+sigma_stress = 0.012
+
+[spreads]
+rho_spread_factor = -0.5    # spreads widen when the equity factor falls
+[spreads.aaa]
+s0 = 0.009
+theta_calm = 0.009
+theta_stress = 0.018
+kappa = 1.5
+sigma_calm = 0.003
+sigma_stress = 0.008
+[spreads.hy]
+s0 = 0.040
+theta_calm = 0.040
+theta_stress = 0.075
+kappa = 1.2
+sigma_calm = 0.010
+sigma_stress = 0.030
+
+[liquidity]
+stress_adv_multiplier = 0.5 # traded volume halves in stress
+
+[costs]
+commission_bps = 3.0
+impact_coefficient = 0.7    # Y in the square-root impact law

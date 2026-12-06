@@ -1,0 +1,62 @@
+# Client risk bands → investment policy parameters.
+# These are documented ASSUMPTIONS, not calibrated to any regulator's rulebook.
+# strategic  : long-run asset-class mix (must sum to 1)
+# class_max  : hard upper bound per asset class
+# CASH always has class_max = 1.0 (holding cash is always permitted — it is the
+# risk-reducing direction).
+
+[policy]
+vol_target_margin = 0.85          # allocator targets vol_budget * margin (safety buffer)
+short_horizon_years = 3.0         # horizon below this ...
+short_horizon_max_band = 2        # ... caps the effective band at 2
+withdrawal_buffer_months = 3      # cash buffer = 3 months of withdrawals
+
+[band.1]
+name = "Conservative"
+vol_budget = 0.04
+max_instrument_risk = 2
+drawdown_limit = 0.05
+max_illiquid_weight = 0.0
+min_cash_weight = 0.05
+strategic = { CASH = 0.20, FIXED_INCOME = 0.80, EQUITY = 0.0, COMMODITY = 0.0, REAL_ESTATE = 0.0 }
+class_max = { CASH = 1.0, FIXED_INCOME = 1.0, EQUITY = 0.0, COMMODITY = 0.0, REAL_ESTATE = 0.0 }
+
+[band.2]
+name = "Moderately Conservative"
+vol_budget = 0.07
+max_instrument_risk = 3
+drawdown_limit = 0.08
+max_illiquid_weight = 0.05
+min_cash_weight = 0.03
+strategic = { CASH = 0.10, FIXED_INCOME = 0.55, EQUITY = 0.25, COMMODITY = 0.10, REAL_ESTATE = 0.0 }
+class_max = { CASH = 1.0, FIXED_INCOME = 1.0, EQUITY = 0.30, COMMODITY = 0.15, REAL_ESTATE = 0.0 }
+
+[band.3]
+name = "Balanced"
+vol_budget = 0.10
+max_instrument_risk = 4
+drawdown_limit = 0.12
+max_illiquid_weight = 0.10
+min_cash_weight = 0.02
+strategic = { CASH = 0.05, FIXED_INCOME = 0.40, EQUITY = 0.43, COMMODITY = 0.07, REAL_ESTATE = 0.05 }
+class_max = { CASH = 1.0, FIXED_INCOME = 1.0, EQUITY = 0.50, COMMODITY = 0.12, REAL_ESTATE = 0.10 }
+
+[band.4]
+name = "Growth"
+vol_budget = 0.14
+max_instrument_risk = 4
+drawdown_limit = 0.18
+max_illiquid_weight = 0.15
+min_cash_weight = 0.02
+strategic = { CASH = 0.03, FIXED_INCOME = 0.25, EQUITY = 0.60, COMMODITY = 0.06, REAL_ESTATE = 0.06 }
+class_max = { CASH = 1.0, FIXED_INCOME = 1.0, EQUITY = 0.70, COMMODITY = 0.12, REAL_ESTATE = 0.12 }
+
+[band.5]
+name = "Aggressive"
+vol_budget = 0.18
+max_instrument_risk = 5
+drawdown_limit = 0.25
+max_illiquid_weight = 0.20
+min_cash_weight = 0.01
+strategic = { CASH = 0.02, FIXED_INCOME = 0.13, EQUITY = 0.75, COMMODITY = 0.05, REAL_ESTATE = 0.05 }
+class_max = { CASH = 1.0, FIXED_INCOME = 1.0, EQUITY = 0.85, COMMODITY = 0.12, REAL_ESTATE = 0.12 }

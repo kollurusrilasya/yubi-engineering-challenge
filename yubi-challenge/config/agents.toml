@@ -1,0 +1,25 @@
+# Agent behaviour settings (documented assumptions).
+
+[strategy]
+rebalance_every_days = 21        # monthly calendar review
+drift_abs_band = 0.05            # rebalance if any |w - w*| > 5pp
+drift_rel_band = 0.25            # ... or > 25% of target (targets >= 5%)
+min_trade_paise = 500000         # ₹5,000 minimum order
+min_trade_frac = 0.0025          # ... or 0.25% of NAV, whichever is larger
+target_buffer = 0.95             # targets use 95% of hard caps (soft target vs hard limit).
+                                 # 0.995 was tried first: ordinary daily moves breached caps (DEVELOPMENT_LOG B5)
+liquidity_buffer = 0.95          # size orders to 95% of the compliance ADV limit
+
+[risk]
+derisk_hysteresis = 0.5          # leave DE_RISK when drawdown < 50% of the limit
+derisk_vol_multiplier = 0.5      # in DE_RISK the strategy targets half the normal vol
+derisk_cooldown_days = 63        # after this long in DE_RISK, if drawdown <= limit: re-enter and reset
+                                 # the high-water mark (without it clients stay defensive forever: B11)
+
+[compliance]
+ruleset_version = "2026.12-r1"
+max_adv_participation = 0.10     # an order may not exceed 10% of average daily traded value
+weight_tolerance = 1e-9          # numerical tolerance for limit comparisons
+
+[cashflows]
+every_days = 21                  # client contributions / withdrawals arrive monthly
