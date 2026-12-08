@@ -1,0 +1,23 @@
+# Render Blueprint for the APMS API. Place at the repository root.
+# If your repo contains this project in a sub-folder (e.g. yubi-challenge/), add:  rootDir: yubi-challenge
+services:
+  - type: web
+    name: apms-api
+    runtime: python
+    plan: free
+    region: singapore            # closest Render region to India
+    buildCommand: pip install --no-deps -r requirements.lock && pip install -r api/requirements.txt
+    startCommand: PYTHONPATH=src uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.1
+      - key: APMS_CORS_ORIGINS   # set to your Vercel URL(s), comma-separated, no trailing slash
+        sync: false
+      - key: APMS_CORS_ORIGIN_REGEX   # optional: allow Vercel preview deployments
+        sync: false
+      - key: APMS_AUTORUN_DEFAULT
+        value: "1"
+      - key: APMS_MAX_STORED_RUNS
+        value: "3"

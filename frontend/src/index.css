@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Design tokens (RGB triplets so Tailwind opacity modifiers work) ---- */
+:root {
+  --bg: 11 18 32;        /* page background: deep navy */
+  --surface: 17 26 44;   /* cards */
+  --raised: 23 35 58;    /* hover / inputs / table header */
+  --line: 34 48 74;      /* borders */
+  --fg: 230 237 247;     /* primary text */
+  --muted: 143 163 191;  /* secondary text */
+  --faint: 98 117 145;   /* tertiary text */
+  --brand: 79 140 255;   /* blue accent */
+  --teal: 45 212 191;    /* teal accent */
+  --ok: 52 211 153;
+  --warn: 245 185 66;
+  --bad: 248 113 113;
+}
+
+@layer base {
+  html { color-scheme: dark; }
+  body {
+    @apply bg-bg text-fg font-sans antialiased;
+    font-feature-settings: "cv11", "ss01", "tnum";
+  }
+  ::selection { background: rgb(var(--brand) / 0.35); }
+  :focus-visible { outline: 2px solid rgb(var(--brand)); outline-offset: 2px; border-radius: 6px; }
+  * { scrollbar-width: thin; scrollbar-color: rgb(var(--line)) transparent; }
+}
+
+@layer components {
+  .card { @apply min-w-0 rounded-xl border border-line bg-surface shadow-card; }
+  .label { @apply text-[11px] font-medium uppercase tracking-wider text-faint; }
+  .num { @apply font-mono tabular-nums; }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-raised px-3 py-2
+      text-sm font-medium text-fg transition-colors hover:border-brand/60 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary { @apply border-brand bg-brand text-bg hover:bg-brand/90 hover:border-brand; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
