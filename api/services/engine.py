@@ -24,8 +24,9 @@ from apms.simulation.scenarios import build_scenario
 from apms.simulation.verifier import verify_run
 
 ROOT = Path(__file__).resolve().parents[2]
-SAMPLE_CLIENTS = ROOT / "data" / "sample" / "clients.json"
-BENCHMARK_FILE = ROOT / "benchmarks" / "results" / "benchmark_results.json"
+PROJECT_ROOT = ROOT / "yubi-challenge"
+SAMPLE_CLIENTS = PROJECT_ROOT / "data" / "sample" / "clients.json"
+BENCHMARK_FILE = PROJECT_ROOT / "benchmarks" / "results" / "benchmark_results.json"
 
 _CFG = None
 

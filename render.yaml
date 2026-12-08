@@ -6,8 +6,8 @@ services:
     runtime: python
     plan: free
     region: singapore            # closest Render region to India
-    buildCommand: pip install --no-deps -r requirements.lock && pip install -r api/requirements.txt
-    startCommand: PYTHONPATH=src uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    buildCommand: pip install --no-deps -r yubi-challenge/requirements.lock && pip install -r api/requirements.txt
+    startCommand: PYTHONPATH=yubi-challenge/src uvicorn api.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /api/health
     autoDeploy: true
     envVars:
